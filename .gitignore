@@ -1,0 +1,71 @@
+# Shell script specific
+*.sh.log
+*.sh.out
+*.sh.err
+
+# Backup files
+*.bak
+*.backup
+*~
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+.tmp/
+temp/
+tmp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.classpath
+*.iml
+
+# Log files
+*.log
+logs/
+log/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Compiled/Generated files
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.pid
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Cache
+.cache/
+*.cache
+
+# Output directories
+output/
+dist/
+build/

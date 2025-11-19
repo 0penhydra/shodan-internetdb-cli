@@ -1,0 +1,32 @@
+#
+# System dependencies for bash script
+# Install with: sudo apt-get install curl jq
+#
+# This script requires the following system packages:
+#
+# Required system packages:
+#   - bash>=4.0 (shell interpreter)
+#   - curl (for making HTTP requests to Shodan API)
+#   - jq (for JSON parsing and processing)
+#   - coreutils (for basic utilities like date, echo, cat)
+#
+# Installation commands by OS:
+#
+# Debian/Ubuntu:
+#   sudo apt-get update
+#   sudo apt-get install -y curl jq
+#
+# CentOS/RHEL/Fedora:
+#   sudo yum install -y curl jq
+#
+# macOS (with Homebrew):
+#   brew install curl jq
+#
+# Arch Linux:
+#   sudo pacman -S curl jq
+#
+# Alpine Linux:
+#   apk add --no-cache curl jq bash
+#
+# Note: This is a bash script project with no Python dependencies.
+# All required tools are system-level command-line utilities.
